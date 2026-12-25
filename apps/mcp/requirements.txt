@@ -1,0 +1,19 @@
+# Dental Clinic Operations FastMCP Server Dependencies
+mcp>=2.3.0
+pydantic>=2.9.0
+httpx>=0.28.0
+pyjwt>=2.10.0
+# Core web framework (Starlette is also imported directly by dental_mcp.app)
+starlette>=0.40.0
+fastapi>=0.115.0
+uvicorn>=0.31.0
+python-dotenv>=1.0.0
+
+# Shared PostgreSQL / PgBouncer Integration (also install local package: pip install -e ../../../db)
+sqlalchemy[asyncio]>=2.0.36
+asyncpg>=0.30.0
+pgvector>=0.3.6
+
+# Development and Testing
+pytest>=8.0.0
+pytest-asyncio>=0.24.0
